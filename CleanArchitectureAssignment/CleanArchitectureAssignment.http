@@ -1,0 +1,6 @@
+@CleanArchitectureAssignment_HostAddress = http://localhost:5137
+
+GET {{CleanArchitectureAssignment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
